@@ -1,0 +1,242 @@
+2025-08-14 13:59:54,221 ｜ INFO ｜ _builder.py ｜ load_pretrained ｜ 217 ｜ Loading pretrained weights from Hugging Face hub (timm/resnet50.a1_in1k)
+2025-08-14 13:59:54,224 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 1049 ｜ Starting new HTTPS connection (1): huggingface.co:443
+2025-08-14 13:59:54,703 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ https://huggingface.co:443 "HEAD /timm/resnet50.a1_in1k/resolve/main/model.safetensors HTTP/1.1" 302 0
+2025-08-14 13:59:54,717 ｜ INFO ｜ _hub.py ｜ load_state_dict_from_hf ｜ 235 ｜ [timm/resnet50.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-08-14 13:59:54,977 ｜ DEBUG ｜ milvus_helpers.py ｜ __init__ ｜ 16 ｜ Successfully connect to Milvus with IP:192.168.255.121 and PORT:19530
+2025-08-14 13:59:54,980 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 241 ｜ Starting new HTTP connection (1): 192.168.255.121:9000
+2025-08-14 13:59:54,997 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "GET /images?location= HTTP/1.1" 200 0
+2025-08-14 13:59:54,999 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "HEAD /images HTTP/1.1" 200 0
+2025-08-14 13:59:54,999 ｜ INFO ｜ minio_helpers.py ｜ _ensure_bucket_exists ｜ 40 ｜ 存储桶已存在: images
+2025-08-14 13:59:54,999 ｜ INFO ｜ minio_helpers.py ｜ __init__ ｜ 28 ｜ MinIO 客户端初始化成功，连接到: 192.168.255.121:9000
+2025-08-14 13:59:55,046 ｜ DEBUG ｜ proactor_events.py ｜ __init__ ｜ 634 ｜ Using proactor: IocpProactor
+2025-08-14 14:15:31,561 ｜ INFO ｜ _builder.py ｜ load_pretrained ｜ 217 ｜ Loading pretrained weights from Hugging Face hub (timm/resnet50.a1_in1k)
+2025-08-14 14:15:31,564 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 1049 ｜ Starting new HTTPS connection (1): huggingface.co:443
+2025-08-14 14:15:32,343 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ https://huggingface.co:443 "HEAD /timm/resnet50.a1_in1k/resolve/main/model.safetensors HTTP/1.1" 302 0
+2025-08-14 14:15:32,344 ｜ INFO ｜ _hub.py ｜ load_state_dict_from_hf ｜ 235 ｜ [timm/resnet50.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-08-14 14:15:32,384 ｜ DEBUG ｜ milvus_helpers.py ｜ __init__ ｜ 16 ｜ Successfully connect to Milvus with IP:192.168.255.121 and PORT:19530
+2025-08-14 14:15:32,409 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 241 ｜ Starting new HTTP connection (1): 192.168.255.121:9000
+2025-08-14 14:15:32,425 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "GET /images?location= HTTP/1.1" 200 0
+2025-08-14 14:15:32,426 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "HEAD /images HTTP/1.1" 200 0
+2025-08-14 14:15:32,427 ｜ INFO ｜ minio_helpers.py ｜ _ensure_bucket_exists ｜ 40 ｜ 存储桶已存在: images
+2025-08-14 14:15:32,427 ｜ INFO ｜ minio_helpers.py ｜ __init__ ｜ 28 ｜ MinIO 客户端初始化成功，连接到: 192.168.255.121:9000
+2025-08-14 14:15:32,437 ｜ DEBUG ｜ proactor_events.py ｜ __init__ ｜ 634 ｜ Using proactor: IocpProactor
+2025-08-14 14:19:24,829 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:19:24,829 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[54:73]
+2025-08-14 14:19:24,829 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[75:103]
+2025-08-14 14:19:24,829 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:19:24,829 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[107:114]
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[170:189]
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[191:222]
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:19:24,830 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:19:24,831 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[282:301]
+2025-08-14 14:19:24,831 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[303:389]
+2025-08-14 14:19:24,831 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:19:24,831 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[391:403]
+2025-08-14 14:19:24,831 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[405:414]
+2025-08-14 14:19:24,831 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:19:24,831 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:19:24,831 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[418:65954]
+2025-08-14 14:19:24,832 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,833 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,834 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,835 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,835 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,835 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,835 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,835 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,873 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,873 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:19:24,873 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:118380]
+2025-08-14 14:19:24,874 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:19:24,874 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_end with no data
+2025-08-14 14:20:19,931 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[54:73]
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[75:103]
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[107:114]
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[170:189]
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[191:222]
+2025-08-14 14:20:19,932 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[282:301]
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[303:389]
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[391:403]
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[405:414]
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:20:19,933 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:20:19,935 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,936 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,936 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,937 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,937 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,938 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,939 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,939 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,940 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,943 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,943 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:20:19,944 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:52844]
+2025-08-14 14:20:19,944 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:20:19,944 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_end with no data
+2025-08-14 14:21:03,002 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[54:73]
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[75:103]
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[107:114]
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[170:189]
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[191:222]
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[282:301]
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[303:389]
+2025-08-14 14:21:03,003 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:21:03,004 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[391:403]
+2025-08-14 14:21:03,004 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[405:414]
+2025-08-14 14:21:03,004 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:21:03,004 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:21:03,004 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[418:65954]
+2025-08-14 14:21:03,004 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,005 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,005 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,005 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,006 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,006 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,006 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,006 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,008 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,008 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:21:03,009 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:118380]
+2025-08-14 14:21:03,009 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:21:03,009 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:21:03,009 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[118436:118455]
+2025-08-14 14:21:03,009 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[118457:118487]
+2025-08-14 14:21:03,009 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:21:03,009 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:21:03,009 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[118491:118494]
+2025-08-14 14:21:03,010 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:21:03,010 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_end with no data
+2025-08-14 14:21:03,029 ｜ DEBUG ｜ milvus_helpers.py ｜ create_collection ｜ 44 ｜ Create Milvus collection: rwg0814
+2025-08-14 14:21:03,543 ｜ DEBUG ｜ milvus_helpers.py ｜ create_index ｜ 76 ｜ Successfully create index in collection:rwg0814 with param:{'metric_type': 'L2', 'index_type': 'IVF_FLAT', 'params': {'nlist': 2048}}
+2025-08-14 14:21:03,559 ｜ DEBUG ｜ mysql_helpers.py ｜ create_mysql_table ｜ 37 ｜ MYSQL create table: rwg0814 with sql: create table if not exists rwg0814(milvus_id TEXT, image_path TEXT, customs_param TEXT, raw_url VARCHAR(255),commodity_id VARCHAR(255),UNIQUE KEY `raw_url` (raw_url,commodity_id) );
+2025-08-14 14:21:03,565 ｜ DEBUG ｜ connectionpool.py ｜ _get_conn ｜ 289 ｜ Resetting dropped connection: 192.168.255.121
+2025-08-14 14:21:03,593 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "PUT /images/rwg0814/c31c0de19a184351ac242ebaf5335d07.png HTTP/1.1" 200 0
+2025-08-14 14:21:03,593 ｜ INFO ｜ minio_helpers.py ｜ upload_image ｜ 78 ｜ 成功上传图片到 MinIO: rwg0814/c31c0de19a184351ac242ebaf5335d07.png
+2025-08-14 14:21:03,593 ｜ INFO ｜ main.py ｜ upload_images ｜ 312 ｜ 成功上传图片至 MinIO, 对象名: rwg0814/c31c0de19a184351ac242ebaf5335d07.png
+2025-08-14 14:21:03,598 ｜ ERROR ｜ main.py ｜ upload_images ｜ 354 ｜ do_upload() takes 7 positional arguments but 8 were given
+2025-08-14 14:22:08,359 ｜ INFO ｜ _builder.py ｜ load_pretrained ｜ 217 ｜ Loading pretrained weights from Hugging Face hub (timm/resnet50.a1_in1k)
+2025-08-14 14:22:08,362 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 1049 ｜ Starting new HTTPS connection (1): huggingface.co:443
+2025-08-14 14:22:08,866 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ https://huggingface.co:443 "HEAD /timm/resnet50.a1_in1k/resolve/main/model.safetensors HTTP/1.1" 302 0
+2025-08-14 14:22:08,870 ｜ INFO ｜ _hub.py ｜ load_state_dict_from_hf ｜ 235 ｜ [timm/resnet50.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-08-14 14:22:08,907 ｜ DEBUG ｜ milvus_helpers.py ｜ __init__ ｜ 16 ｜ Successfully connect to Milvus with IP:192.168.255.121 and PORT:19530
+2025-08-14 14:22:08,910 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 241 ｜ Starting new HTTP connection (1): 192.168.255.121:9000
+2025-08-14 14:22:08,912 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "GET /images?location= HTTP/1.1" 200 0
+2025-08-14 14:22:08,913 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "HEAD /images HTTP/1.1" 200 0
+2025-08-14 14:22:08,913 ｜ INFO ｜ minio_helpers.py ｜ _ensure_bucket_exists ｜ 40 ｜ 存储桶已存在: images
+2025-08-14 14:22:08,913 ｜ INFO ｜ minio_helpers.py ｜ __init__ ｜ 28 ｜ MinIO 客户端初始化成功，连接到: 192.168.255.121:9000
+2025-08-14 14:22:08,925 ｜ DEBUG ｜ proactor_events.py ｜ __init__ ｜ 634 ｜ Using proactor: IocpProactor
+2025-08-14 14:22:16,262 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:22:16,263 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[54:73]
+2025-08-14 14:22:16,263 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[75:103]
+2025-08-14 14:22:16,263 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:22:16,263 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:22:16,264 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[107:114]
+2025-08-14 14:22:16,264 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:22:16,264 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:22:16,264 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[170:189]
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[191:222]
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[282:301]
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[303:389]
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[391:403]
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[405:414]
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:22:16,265 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:22:16,266 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[418:130700]
+2025-08-14 14:22:16,266 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,267 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,267 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,268 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,268 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,268 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,268 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,269 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,275 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:131072]
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[0:53634]
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_begin with no data
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_field with data[53690:53709]
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_header_value with data[53711:53741]
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_header_end with no data
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_headers_finished with no data
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 625 ｜ Calling on_part_data with data[53745:53748]
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_part_end with no data
+2025-08-14 14:22:16,276 ｜ DEBUG ｜ multipart.py ｜ callback ｜ 628 ｜ Calling on_end with no data
+2025-08-14 14:22:16,280 ｜ DEBUG ｜ mysql_helpers.py ｜ create_mysql_table ｜ 37 ｜ MYSQL create table: rwg0814 with sql: create table if not exists rwg0814(milvus_id TEXT, image_path TEXT, customs_param TEXT, raw_url VARCHAR(255),commodity_id VARCHAR(255),UNIQUE KEY `raw_url` (raw_url,commodity_id) );
+2025-08-14 14:22:16,309 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "PUT /images/rwg0814/09769b0ac73c4a4684af1d8632345a43.png HTTP/1.1" 200 0
+2025-08-14 14:22:16,309 ｜ INFO ｜ minio_helpers.py ｜ upload_image ｜ 78 ｜ 成功上传图片到 MinIO: rwg0814/09769b0ac73c4a4684af1d8632345a43.png
+2025-08-14 14:22:16,309 ｜ INFO ｜ main.py ｜ upload_images ｜ 312 ｜ 成功上传图片至 MinIO, 对象名: rwg0814/09769b0ac73c4a4684af1d8632345a43.png
+2025-08-14 14:22:16,312 ｜ INFO ｜ node.py ｜ process ｜ 167 ｜ Begin to run Node-_input
+2025-08-14 14:22:16,313 ｜ INFO ｜ node.py ｜ process ｜ 167 ｜ Begin to run Node-image-decode/cv2-rgb-0
+2025-08-14 14:22:16,313 ｜ INFO ｜ node.py ｜ process ｜ 167 ｜ Begin to run Node-image-embedding/timm-1
+2025-08-14 14:22:16,313 ｜ INFO ｜ node.py ｜ process ｜ 167 ｜ Begin to run Node-towhee/np-normalize-2
+2025-08-14 14:22:16,313 ｜ INFO ｜ node.py ｜ process ｜ 167 ｜ Begin to run Node-_output
+2025-08-14 14:22:16,467 ｜ DEBUG ｜ milvus_helpers.py ｜ insert ｜ 61 ｜ Inserted 1 vectors to Milvus in collection: rwg0814
+2025-08-14 14:22:16,467 ｜ DEBUG ｜ milvus_helpers.py ｜ insert ｜ 63 ｜ Total inserted 1 vectors to Milvus in collection: rwg0814
+2025-08-14 14:22:16,472 ｜ DEBUG ｜ mysql_helpers.py ｜ create_mysql_table ｜ 37 ｜ MYSQL create table: rwg0814 with sql: create table if not exists rwg0814(milvus_id TEXT, image_path TEXT, customs_param TEXT, raw_url VARCHAR(255),commodity_id VARCHAR(255),UNIQUE KEY `raw_url` (raw_url,commodity_id) );
+2025-08-14 14:22:16,473 ｜ DEBUG ｜ mysql_helpers.py ｜ load_data_to_mysql ｜ 46 ｜ 上传数据：[('457864692396935046', 'rwg0814/09769b0ac73c4a4684af1d8632345a43.png', '', None)]
+2025-08-14 14:22:16,476 ｜ DEBUG ｜ mysql_helpers.py ｜ load_data_to_mysql ｜ 50 ｜ MYSQL loads data and customs_param to table: rwg0814 successfully
+2025-08-14 14:22:16,476 ｜ INFO ｜ main.py ｜ upload_images ｜ 345 ｜ 成功上传图片至数据库, 图片Id: 457864692396935046，MinIO对象: rwg0814/09769b0ac73c4a4684af1d8632345a43.png
+2025-08-14 14:27:42,322 ｜ INFO ｜ _builder.py ｜ load_pretrained ｜ 217 ｜ Loading pretrained weights from Hugging Face hub (timm/resnet50.a1_in1k)
+2025-08-14 14:27:42,325 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 1049 ｜ Starting new HTTPS connection (1): huggingface.co:443
+2025-08-14 14:27:43,194 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ https://huggingface.co:443 "HEAD /timm/resnet50.a1_in1k/resolve/main/model.safetensors HTTP/1.1" 302 0
+2025-08-14 14:27:43,196 ｜ INFO ｜ _hub.py ｜ load_state_dict_from_hf ｜ 235 ｜ [timm/resnet50.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-08-14 14:27:43,246 ｜ DEBUG ｜ milvus_helpers.py ｜ __init__ ｜ 16 ｜ Successfully connect to Milvus with IP:192.168.255.121 and PORT:19530
+2025-08-14 14:27:43,264 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 241 ｜ Starting new HTTP connection (1): 192.168.255.121:9000
+2025-08-14 14:27:43,267 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "GET /images?location= HTTP/1.1" 200 0
+2025-08-14 14:27:43,268 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "HEAD /images HTTP/1.1" 200 0
+2025-08-14 14:27:43,268 ｜ INFO ｜ minio_helpers.py ｜ _ensure_bucket_exists ｜ 40 ｜ 存储桶已存在: images
+2025-08-14 14:27:43,268 ｜ INFO ｜ minio_helpers.py ｜ __init__ ｜ 28 ｜ MinIO 客户端初始化成功，连接到: 192.168.255.121:9000
+2025-08-14 14:27:43,279 ｜ DEBUG ｜ proactor_events.py ｜ __init__ ｜ 634 ｜ Using proactor: IocpProactor
+2025-08-14 14:30:52,683 ｜ DEBUG ｜ connectionpool.py ｜ _get_conn ｜ 289 ｜ Resetting dropped connection: 192.168.255.121
+2025-08-14 14:30:52,689 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "GET /images/rwg0814/09769b0ac73c4a4684af1d8632345a43.png HTTP/1.1" 200 1494636
+2025-08-14 14:30:52,712 ｜ INFO ｜ minio_helpers.py ｜ download_image ｜ 101 ｜ 成功从 MinIO 下载图片: rwg0814/09769b0ac73c4a4684af1d8632345a43.png
+2025-08-14 14:37:37,400 ｜ INFO ｜ _builder.py ｜ load_pretrained ｜ 217 ｜ Loading pretrained weights from Hugging Face hub (timm/resnet50.a1_in1k)
+2025-08-14 14:37:37,403 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 1049 ｜ Starting new HTTPS connection (1): huggingface.co:443
+2025-08-14 14:37:38,475 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ https://huggingface.co:443 "HEAD /timm/resnet50.a1_in1k/resolve/main/model.safetensors HTTP/1.1" 302 0
+2025-08-14 14:37:38,480 ｜ INFO ｜ _hub.py ｜ load_state_dict_from_hf ｜ 235 ｜ [timm/resnet50.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-08-14 14:37:38,527 ｜ DEBUG ｜ milvus_helpers.py ｜ __init__ ｜ 16 ｜ Successfully connect to Milvus with IP:192.168.255.121 and PORT:19530
+2025-08-14 14:37:38,549 ｜ DEBUG ｜ connectionpool.py ｜ _new_conn ｜ 241 ｜ Starting new HTTP connection (1): 192.168.255.121:9000
+2025-08-14 14:37:38,564 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "GET /images?location= HTTP/1.1" 200 0
+2025-08-14 14:37:38,566 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "HEAD /images HTTP/1.1" 200 0
+2025-08-14 14:37:38,566 ｜ INFO ｜ minio_helpers.py ｜ _ensure_bucket_exists ｜ 40 ｜ 存储桶已存在: images
+2025-08-14 14:37:38,566 ｜ INFO ｜ minio_helpers.py ｜ __init__ ｜ 28 ｜ MinIO 客户端初始化成功，连接到: 192.168.255.121:9000
+2025-08-14 14:37:38,578 ｜ DEBUG ｜ proactor_events.py ｜ __init__ ｜ 634 ｜ Using proactor: IocpProactor
+2025-08-14 15:22:13,538 ｜ DEBUG ｜ connectionpool.py ｜ _get_conn ｜ 289 ｜ Resetting dropped connection: 192.168.255.121
+2025-08-14 15:22:13,551 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "GET /images/rwg0814/09769b0ac73c4a4684af1d8632345a43.png HTTP/1.1" 200 1494636
+2025-08-14 15:22:13,567 ｜ INFO ｜ minio_helpers.py ｜ download_image ｜ 101 ｜ 成功从 MinIO 下载图片: rwg0814/09769b0ac73c4a4684af1d8632345a43.png
+2025-08-14 15:23:10,673 ｜ DEBUG ｜ connectionpool.py ｜ _get_conn ｜ 289 ｜ Resetting dropped connection: 192.168.255.121
+2025-08-14 15:23:10,676 ｜ DEBUG ｜ connectionpool.py ｜ _make_request ｜ 544 ｜ http://192.168.255.121:9000 "GET /images//data/rwg_10/73aa436b206740ffb70e9835865b0e11.png HTTP/1.1" 404 416
+2025-08-14 15:23:10,677 ｜ ERROR ｜ minio_helpers.py ｜ download_image ｜ 105 ｜ 从 MinIO 下载图片失败: S3 operation failed; code: NoSuchKey, message: The specified key does not exist., resource: /images//data/rwg_10/73aa436b206740ffb70e9835865b0e11.png, request_id: 185B9141B26F70C2, host_id: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855, bucket_name: images, object_name: data/rwg_10/73aa436b206740ffb70e9835865b0e11.png
+2025-08-14 15:23:10,677 ｜ ERROR ｜ main.py ｜ get_img_content ｜ 144 ｜ Get image content error: S3 operation failed; code: NoSuchKey, message: The specified key does not exist., resource: /images//data/rwg_10/73aa436b206740ffb70e9835865b0e11.png, request_id: 185B9141B26F70C2, host_id: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855, bucket_name: images, object_name: data/rwg_10/73aa436b206740ffb70e9835865b0e11.png
