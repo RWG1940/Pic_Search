@@ -23,7 +23,7 @@ def do_upload(table_name: str, img_path: str, customs_param: str, raw_url: str, 
          LOGGER.error(f"Error with upload : {e}")
          sys.exit(1)
 
-def do_upload_minio(table_name: str, object_name: str, customs_param: str, raw_url: str, model: Resnet50,
+def do_upload_minio(commodity_id, table_name: str, object_name: str, customs_param: str, raw_url: str, model: Resnet50,
               milvus_client: MilvusHelper,
               mysql_cli: MySQLHelper, temp_img_path: str = None):
     """
@@ -53,7 +53,7 @@ def do_upload_minio(table_name: str, object_name: str, customs_param: str, raw_u
         mysql_cli.create_mysql_table(table_name)
 
         # 在数据库中存储 MinIO 对象名，而不是本地路径
-        data = [(str(ids[0]), object_name, customs_param, raw_url)]
+        data = [(str(ids[0]), object_name, customs_param, raw_url,commodity_id)]
         mysql_cli.load_data_to_mysql(table_name, data)
         return ids[0]
     except Exception as e:

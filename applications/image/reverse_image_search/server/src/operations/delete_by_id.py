@@ -17,16 +17,13 @@ def do_delete_by_id(table_name, milvus_id, milvus_cli, mysql_cli):
         status_milvus = milvus_cli.delete_entity_by_id(table_name, milvus_id)
         
         # 删除图片文件
-        if image_path:
-            # 确保路径格式正确
-            image_path = os.path.normpath(image_path)
-            if os.path.exists(image_path):
-                try:
-                    os.remove(image_path)
-                    LOGGER.debug(f"Successfully deleted image file: {image_path}")
-                except Exception as e:
-                    LOGGER.error(f"Failed to delete image file: {e}")
-                    # 即使图片删除失败，只要数据库删除成功就返回True
+        if image_path and os.path.exists(image_path):
+            try:
+                os.remove(image_path)
+                LOGGER.debug(f"Successfully deleted image file: {image_path}")
+            except Exception as e:
+                LOGGER.error(f"Failed to delete image file: {e}")
+                # 即使图片删除失败，只要数据库删除成功就返回True
         
         if status_mysql and status_milvus:
             return True

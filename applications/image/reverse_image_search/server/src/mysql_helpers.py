@@ -12,26 +12,32 @@ class MySQLHelper():
     连接信息通过配置文件获取
 
     """
-
     def __init__(self):
         self.conn = pymysql.connect(host=MYSQL_HOST, user=MYSQL_USER, port=MYSQL_PORT, password=MYSQL_PWD,
                                     database=MYSQL_DB,
-                                    local_infile=True)
+                                    local_infile=True,
+                                    autocommit=True,
+                                    connect_timeout=30, 
+                                    read_timeout=30 )
         self.cursor = self.conn.cursor()
 
     def test_connection(self):
         # 测试数据库连接是否正常
         try:
             self.conn.ping()
+            LOGGER.info("MYSQL connection is ok.")
         except Exception:
             self.conn = pymysql.connect(host=MYSQL_HOST, user=MYSQL_USER, port=MYSQL_PORT, password=MYSQL_PWD,
-                                        database=MYSQL_DB, local_infile=True)
+                                    database=MYSQL_DB,local_infile=True,
+                                     autocommit=True,
+                                    connect_timeout=30, 
+                                    read_timeout=30)
             self.cursor = self.conn.cursor()
 
     def create_mysql_table(self, table_name):
         # 创建表
         self.test_connection()
-        sql = "create table if not exists " + table_name + "(milvus_id TEXT, image_path TEXT, customs_param TEXT, raw_url VARCHAR(255),commodity_id VARCHAR(255),UNIQUE KEY `raw_url` (raw_url,commodity_id) );"
+        sql = "create table if not exists " + table_name + "(milvus_id BIGINT, image_path TEXT, customs_param TEXT, raw_url VARCHAR(255),commodity_id VARCHAR(255),UNIQUE KEY `raw_url` (raw_url,commodity_id),INDEX `idx_milvus_id` (`milvus_id`) );"
         try:
             self.cursor.execute(sql)
             LOGGER.debug(f"MYSQL create table: {table_name} with sql: {sql}")
@@ -42,7 +48,7 @@ class MySQLHelper():
     def load_data_to_mysql(self, table_name, data):
         # 将数据加载到MySQL表中，支持批量插入
         self.test_connection()
-        sql = "insert into " + table_name + " (milvus_id,image_path,customs_param,raw_url) values (%s,%s,%s,%s);"
+        sql = "insert into " + table_name + " (milvus_id,image_path,customs_param,raw_url,commodity_id) values (%s,%s,%s,%s,%s);"
         LOGGER.debug(f"上传数据：{data}")
         try:
             self.cursor.executemany(sql, data)
@@ -124,21 +130,21 @@ class MySQLHelper():
             count_sql = f"select count(*) from {table_name};"
             self.cursor.execute(count_sql)
             total = self.cursor.fetchone()[0]
-
+            
             # 计算偏移量
             offset = (page_num - 1) * page_size
-
+            
             # 获取分页数据
             sql = f"select milvus_id, image_path,customs_param from {table_name} limit {offset}, {page_size};"
             self.cursor.execute(sql)
             results = self.cursor.fetchall()
-
+            
             # 将结果转换为字典列表
-            data = [{"milvus_id": str(row[0]), "image_path": row[1], "customs_param": row[2]} for row in results]
-
+            data = [{"milvus_id": str(row[0]), "image_path": row[1], "customs_param":row[2]} for row in results]
+            
             # 计算总页数
             total_pages = (total + page_size - 1) // page_size
-
+            
             LOGGER.debug(f"MYSQL get data from table:{table_name} with pagination")
             return {
                 "total": total,
@@ -186,12 +192,12 @@ class MySQLHelper():
         except Exception as e:
             LOGGER.error(f"MYSQL ERROR: {e}")
             raise e
-
-    def get_url_id_by_table_name(self, table_name: str, raw_url: str, commodity_id: str) -> str:
+        
+    def get_url_id_by_table_name(self, table_name: str,raw_url:str,commodity_id:str) -> str:
         try:
             self.test_connection()
             sql = f"SELECT milvus_id FROM {table_name} WHERE raw_url = %s AND commodity_id = %s"
-            self.cursor.execute(sql, (raw_url, commodity_id))
+            self.cursor.execute(sql, (raw_url,commodity_id))
             result = self.cursor.fetchone()
             return result[0] if result else None
         except Exception as e:

@@ -8,7 +8,6 @@ class MilvusHelper:
     """
     Milvus Helper
     """
-
     def __init__(self):
         try:
             self.collection = None
@@ -38,7 +37,7 @@ class MilvusHelper:
         try:
             field1 = FieldSchema(name="id", dtype=DataType.INT64, description="int64", is_primary=True, auto_id=True)
             field2 = FieldSchema(name="embedding", dtype=DataType.FLOAT_VECTOR, description="float vector",
-                                 dim=VECTOR_DIMENSION, is_primary=False)
+                                    dim=VECTOR_DIMENSION, is_primary=False)
             schema = CollectionSchema(fields=[field1, field2], description="collection description")
             self.collection = Collection(name=collection_name, schema=schema)
             LOGGER.debug(f"Create Milvus collection: {collection_name}")
@@ -51,7 +50,7 @@ class MilvusHelper:
         try:
             self.set_collection(collection_name)
             ids = []
-
+            
             # 分批插入
             for i in range(0, len(vectors), batch_size):
                 batch_vectors = vectors[i:i + batch_size]  # 获取当前批次
@@ -59,7 +58,7 @@ class MilvusHelper:
                 mr = self.collection.insert(data)
                 ids.extend(mr.primary_keys)  # 将当前批次的插入ID添加到ids列表
                 LOGGER.debug(f"Inserted {len(batch_vectors)} vectors to Milvus in collection: {collection_name}")
-
+            
             LOGGER.debug(f"Total inserted {len(ids)} vectors to Milvus in collection: {collection_name}")
             return ids
         except Exception as e:

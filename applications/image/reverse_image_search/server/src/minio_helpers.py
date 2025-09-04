@@ -4,8 +4,8 @@ from datetime import timedelta
 from minio import Minio
 from minio.error import S3Error
 from config import (
-    MINIO_HOST, MINIO_PORT, MINIO_ACCESS_KEY, 
-    MINIO_SECRET_KEY, MINIO_BUCKET_NAME, MINIO_SECURE
+    MINIO_HOST, MINIO_PORT, MINIO_ROOT_USER, 
+    MINIO_ROOT_PASSWORD, MINIO_BUCKET_NAME, MINIO_SECURE
 )
 from logs import LOGGER
 from typing import Optional, Tuple
@@ -19,8 +19,8 @@ class MinioHelper:
         try:
             self.client = Minio(
                 f"{MINIO_HOST}:{MINIO_PORT}",
-                access_key=MINIO_ACCESS_KEY,
-                secret_key=MINIO_SECRET_KEY,
+                access_key=MINIO_ROOT_USER,
+                secret_key=MINIO_ROOT_PASSWORD,
                 secure=MINIO_SECURE
             )
             self.bucket_name = MINIO_BUCKET_NAME
